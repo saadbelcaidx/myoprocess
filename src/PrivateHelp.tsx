@@ -17,21 +17,26 @@ export default function PrivateHelp() {
 
       <main>
         <section className="hero">
-          <p className="tagline">Private · 4 spots</p>
-          <h1>I'm taking on 4 people directly.</h1>
+          <p className="tagline">Private · 3 spots</p>
+          <h1>I'm taking on 3 people directly.</h1>
         </section>
 
         <div className="note">
           <p>
-            Quick context: myoProcess is doing well. There's a team running it
-            now and an investor came in, so for the first time in a while I
-            actually have free time.
+            Quick context: myoProcess did $244,688 last month, and I spent a
+            grand total of 1 hour and 43 minutes operating the business (yes, I
+            actually timed it!).
           </p>
           <p>
-            This is what I want to spend it on. It's the part I'm best at and
-            enjoy most: taking someone who already gets the system and helping
-            them get to the income they're actually after, a lot faster than
-            they'd get there alone.
+            There's a team running it now, an investor came in, and for the
+            first time in probably 3 years, I have a ridiculous amount of free
+            time.
+          </p>
+          <p>And this is what I want to spend some of that time on.</p>
+          <p>
+            Taking someone who already understands the system and helping them
+            get to the income they're actually after, a lot faster than they'd
+            get there on their own.
           </p>
         </div>
 
@@ -39,19 +44,31 @@ export default function PrivateHelp() {
 
         <section className="section">
           <div className="note">
+            <h2>So what does this actually look like?</h2>
             <p>
-              You already know the system. This is for the people who are in it
-              but want someone to tell them exactly what to fix and what to do
-              next.
+              It's considerably more hands-on than what we do inside SSM.
+            </p>
+            <p>
+              In short, you get to copy the system I'm using right now. 8
+              customers, generating an average of $30,586/month per customer, on
+              6–12 month contracts. And when you get stuck on something on a
+              Tuesday, you get the solution an hour later.
+            </p>
+            <h2>Who is this for?</h2>
+            <p>
+              People who already understand the business model and have a
+              specific income they want to get to (think: “Saad, I'm only making
+              $xk/month and I want to get to $30k/month”).
+            </p>
+            <p>
+              I'm taking on 3 people because I want to be involved in all three
+              businesses.
+            </p>
+            <p>
+              If that's you, message me. Tell me where you're at and what you're
+              trying to get to. We'll take it from there.
             </p>
           </div>
-          <p className="engagement">
-            4 spots. That's all the time I have for it right now.
-          </p>
-          <p className="note-cta">
-            If that's you, message me. Tell me where you're at and what you're
-            trying to get to. We'll take it from there.
-          </p>
           <a
             href="/go-skool"
             target="_blank"
